@@ -20,9 +20,7 @@
 	"LVS_IGNORE": [
 		""
 	],
-	"LVS_SPICE_FILES": [
-		"$UPRJ_ROOT/final/spice/system_top_pad_wrapper.spice"
-	],
+	"LVS_SPICE_FILES": [],
 	"LVS_VERILOG_FILES": [
 		"$UPRJ_ROOT/final/nl/system_top_pad_wrapper.nl.v"
 	],
