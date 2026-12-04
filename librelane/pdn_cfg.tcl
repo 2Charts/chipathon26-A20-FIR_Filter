@@ -168,6 +168,10 @@ if { $::env(PDN_CORE_RING) == 1 } {
 # Padframe power bridge (A20_BH: connect West VSS and North VDD pins to core ring)
 # =============================================================================
 
+# Disabled: the A20_BH pad-ring DEF (FP_DEF_TEMPLATE) is no longer used, and the
+# builder needs it to locate the pad power pins. Set to 1 to re-enable.
+set ::_PG_ENABLE_BRIDGES 0
+
 set ::_PG_BRIDGE_W_UM   2.0     ;# width (Y) of the VSS and VDD bridges
 set ::_PG_M2_LAND_UM    2.0     ;# VDD Metal2 landing reach from the die edge
 set ::_PG_M3_EDGE_UM    0.20    ;# Metal3 hop start offset from the die edge
@@ -359,7 +363,7 @@ proc _pg_build_power_bridges {} {
     }
 }
 
-if {[info commands pdngen] ne "" && [info commands _pg_pdngen_real] eq ""} {
+if {$::_PG_ENABLE_BRIDGES && [info commands pdngen] ne "" && [info commands _pg_pdngen_real] eq ""} {
     rename pdngen _pg_pdngen_real
     proc pdngen {args} {
         set rc [uplevel 1 [list _pg_pdngen_real {*}$args]]

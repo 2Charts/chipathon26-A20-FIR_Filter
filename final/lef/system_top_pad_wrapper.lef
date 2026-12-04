@@ -6,101 +6,197 @@ MACRO system_top_pad_wrapper
   CLASS BLOCK ;
   FOREIGN system_top_pad_wrapper ;
   ORIGIN 0.000 0.000 ;
-  SIZE 1110.000 BY 550.000 ;
+  SIZE 1100.000 BY 605.000 ;
   PIN VDD
-    DIRECTION INPUT ;
+    DIRECTION INOUT ;
     USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 331.360 549.000 340.860 550.000 ;
+      LAYER Metal4 ;
+        RECT 25.600 4.860 27.200 598.820 ;
     END
-  END VDD
-  PIN VDD
-    DIRECTION INPUT ;
-    USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 343.760 549.000 354.010 550.000 ;
+      LAYER Metal4 ;
+        RECT 100.600 4.860 102.200 598.820 ;
     END
-  END VDD
-  PIN VDD
-    DIRECTION INPUT ;
-    USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 355.610 549.000 365.860 550.000 ;
+      LAYER Metal4 ;
+        RECT 175.600 4.860 177.200 598.820 ;
     END
-  END VDD
-  PIN VDD
-    DIRECTION INPUT ;
-    USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 369.140 549.000 379.390 550.000 ;
+      LAYER Metal4 ;
+        RECT 250.600 4.860 252.200 598.820 ;
     END
-  END VDD
-  PIN VDD
-    DIRECTION INPUT ;
-    USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 380.990 549.000 391.240 550.000 ;
+      LAYER Metal4 ;
+        RECT 325.600 4.860 327.200 598.820 ;
     END
-  END VDD
-  PIN VDD
-    DIRECTION INPUT ;
-    USE POWER ;
     PORT
-      LAYER Metal2 ;
-        RECT 394.140 549.000 403.640 550.000 ;
+      LAYER Metal4 ;
+        RECT 400.600 4.860 402.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 475.600 4.860 477.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 550.600 4.860 552.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 625.600 4.860 627.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 700.600 4.860 702.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 775.600 4.860 777.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 850.600 4.860 852.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 925.600 4.860 927.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 1000.600 4.860 1002.200 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 1075.600 4.860 1077.200 598.820 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 27.610 1096.660 29.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 102.610 1096.660 104.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 177.610 1096.660 179.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 252.610 1096.660 254.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 327.610 1096.660 329.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 402.610 1096.660 404.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 477.610 1096.660 479.210 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 552.610 1096.660 554.210 ;
     END
   END VDD
   PIN VSS
-    DIRECTION INPUT ;
+    DIRECTION INOUT ;
     USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 46.360 1.000 55.860 ;
+      LAYER Metal4 ;
+        RECT 28.200 4.860 29.800 598.820 ;
     END
-  END VSS
-  PIN VSS
-    DIRECTION INPUT ;
-    USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 58.760 1.000 69.010 ;
+      LAYER Metal4 ;
+        RECT 103.200 4.860 104.800 598.820 ;
     END
-  END VSS
-  PIN VSS
-    DIRECTION INPUT ;
-    USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 70.610 1.000 80.860 ;
+      LAYER Metal4 ;
+        RECT 178.200 4.860 179.800 598.820 ;
     END
-  END VSS
-  PIN VSS
-    DIRECTION INPUT ;
-    USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 84.140 1.000 94.390 ;
+      LAYER Metal4 ;
+        RECT 253.200 4.860 254.800 598.820 ;
     END
-  END VSS
-  PIN VSS
-    DIRECTION INPUT ;
-    USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 95.990 1.000 106.240 ;
+      LAYER Metal4 ;
+        RECT 328.200 4.860 329.800 598.820 ;
     END
-  END VSS
-  PIN VSS
-    DIRECTION INPUT ;
-    USE GROUND ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 109.140 1.000 118.640 ;
+      LAYER Metal4 ;
+        RECT 403.200 4.860 404.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 478.200 4.860 479.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 553.200 4.860 554.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 628.200 4.860 629.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 703.200 4.860 704.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 778.200 4.860 779.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 853.200 4.860 854.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 928.200 4.860 929.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 1003.200 4.860 1004.800 598.820 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 1078.200 4.860 1079.800 598.820 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 30.210 1096.660 31.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 105.210 1096.660 106.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 180.210 1096.660 181.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 255.210 1096.660 256.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 330.210 1096.660 331.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 405.210 1096.660 406.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 480.210 1096.660 481.810 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 3.180 555.210 1096.660 556.810 ;
     END
   END VSS
   PIN clk
@@ -109,8 +205,8 @@ MACRO system_top_pad_wrapper
     ANTENNAGATEAREA 4.738000 ;
     ANTENNADIFFAREA 0.410400 ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 148.760 1.000 149.140 ;
+      LAYER Metal3 ;
+        RECT 0.000 378.560 0.560 379.120 ;
     END
   END clk
   PIN clk_PD
@@ -119,7 +215,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 209.290 1.000 209.670 ;
+        RECT 627.200 0.000 627.760 0.560 ;
     END
   END clk_PD
   PIN clk_PU
@@ -128,7 +224,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 213.655 1.000 214.035 ;
+        RECT 529.760 604.440 530.320 605.000 ;
     END
   END clk_PU
   PIN cs_n
@@ -138,7 +234,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.410400 ;
     PORT
       LAYER Metal2 ;
-        RECT 233.760 549.000 234.140 550.000 ;
+        RECT 496.160 604.440 496.720 605.000 ;
     END
   END cs_n
   PIN cs_n_PD
@@ -147,7 +243,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 294.290 549.000 294.670 550.000 ;
+        RECT 590.240 0.000 590.800 0.560 ;
     END
   END cs_n_PD
   PIN cs_n_PU
@@ -156,7 +252,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 298.655 549.000 299.035 550.000 ;
+        RECT 644.000 0.000 644.560 0.560 ;
     END
   END cs_n_PU
   PIN miso_CS
@@ -165,7 +261,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 101.260 549.000 101.640 550.000 ;
+        RECT 589.120 0.000 589.680 0.560 ;
     END
   END miso_CS
   PIN miso_IE
@@ -174,7 +270,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 93.235 549.000 93.615 550.000 ;
+        RECT 565.600 604.440 566.160 605.000 ;
     END
   END miso_IE
   PIN miso_IN
@@ -182,7 +278,7 @@ MACRO system_top_pad_wrapper
     USE SIGNAL ;
     PORT
       LAYER Metal2 ;
-        RECT 33.760 549.000 34.140 550.000 ;
+        RECT 1.120 0.000 1.680 0.560 ;
     END
   END miso_IN
   PIN miso_OUT
@@ -191,7 +287,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.897600 ;
     PORT
       LAYER Metal2 ;
-        RECT 35.220 549.000 35.600 550.000 ;
+        RECT 566.720 604.440 567.280 605.000 ;
     END
   END miso_OUT
   PIN miso_PD
@@ -200,7 +296,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 94.290 549.000 94.670 550.000 ;
+        RECT 621.600 0.000 622.160 0.560 ;
     END
   END miso_PD
   PIN miso_PU
@@ -209,7 +305,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 98.655 549.000 99.035 550.000 ;
+        RECT 411.040 604.440 411.600 605.000 ;
     END
   END miso_PU
   PIN miso_SL
@@ -218,7 +314,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 35.950 549.000 36.330 550.000 ;
+        RECT 618.240 0.000 618.800 0.560 ;
     END
   END miso_SL
   PIN miso_oe
@@ -227,7 +323,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.897600 ;
     PORT
       LAYER Metal2 ;
-        RECT 34.490 549.000 34.870 550.000 ;
+        RECT 561.120 604.440 561.680 605.000 ;
     END
   END miso_oe
   PIN mosi
@@ -237,7 +333,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.410400 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 448.760 1.000 449.140 ;
+        RECT 477.120 604.440 477.680 605.000 ;
     END
   END mosi
   PIN mosi_PD
@@ -246,7 +342,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 509.290 1.000 509.670 ;
+        RECT 642.880 0.000 643.440 0.560 ;
     END
   END mosi_PD
   PIN mosi_PU
@@ -255,7 +351,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 513.655 1.000 514.035 ;
+        RECT 1016.960 604.440 1017.520 605.000 ;
     END
   END mosi_PU
   PIN rst_n
@@ -265,7 +361,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.410400 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 248.760 1.000 249.140 ;
+        RECT 239.680 0.000 240.240 0.560 ;
     END
   END rst_n
   PIN rst_n_PD
@@ -274,7 +370,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 309.290 1.000 309.670 ;
+        RECT 742.560 0.000 743.120 0.560 ;
     END
   END rst_n_PD
   PIN rst_n_PU
@@ -283,7 +379,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 313.655 1.000 314.035 ;
+        RECT 637.280 0.000 637.840 0.560 ;
     END
   END rst_n_PU
   PIN sck
@@ -293,7 +389,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.410400 ;
     PORT
       LAYER Metal2 ;
-        RECT 133.760 549.000 134.140 550.000 ;
+        RECT 480.480 604.440 481.040 605.000 ;
     END
   END sck
   PIN sck_PD
@@ -302,7 +398,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 194.290 549.000 194.670 550.000 ;
+        RECT 568.960 604.440 569.520 605.000 ;
     END
   END sck_PD
   PIN sck_PU
@@ -311,7 +407,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 198.655 549.000 199.035 550.000 ;
+        RECT 528.640 604.440 529.200 605.000 ;
     END
   END sck_PU
   PIN uart_rx
@@ -320,8 +416,8 @@ MACRO system_top_pad_wrapper
     ANTENNAGATEAREA 0.396000 ;
     ANTENNADIFFAREA 0.410400 ;
     PORT
-      LAYER Metal2 ;
-        RECT 0.000 348.760 1.000 349.140 ;
+      LAYER Metal3 ;
+        RECT 0.000 412.160 0.560 412.720 ;
     END
   END uart_rx
   PIN uart_rx_PD
@@ -330,7 +426,7 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 409.290 1.000 409.670 ;
+        RECT 553.280 604.440 553.840 605.000 ;
     END
   END uart_rx_PD
   PIN uart_rx_PU
@@ -339,76 +435,75 @@ MACRO system_top_pad_wrapper
     ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal2 ;
-        RECT 0.000 413.655 1.000 414.035 ;
+        RECT 1050.560 0.000 1051.120 0.560 ;
     END
   END uart_rx_PU
   OBS
       LAYER Nwell ;
-        RECT 9.650 11.330 1100.270 537.470 ;
+        RECT 9.650 11.330 1090.190 592.350 ;
       LAYER Metal1 ;
-        RECT 10.080 11.460 1099.840 537.340 ;
+        RECT 10.080 11.460 1089.760 592.220 ;
       LAYER Metal2 ;
-        RECT 0.700 548.700 33.460 549.000 ;
-        RECT 36.630 548.700 92.935 549.000 ;
-        RECT 93.915 548.700 93.990 549.000 ;
-        RECT 94.970 548.700 98.355 549.000 ;
-        RECT 99.335 548.700 100.960 549.000 ;
-        RECT 101.940 548.700 133.460 549.000 ;
-        RECT 134.440 548.700 193.990 549.000 ;
-        RECT 194.970 548.700 198.355 549.000 ;
-        RECT 199.335 548.700 233.460 549.000 ;
-        RECT 234.440 548.700 293.990 549.000 ;
-        RECT 294.970 548.700 298.355 549.000 ;
-        RECT 299.335 548.700 331.060 549.000 ;
-        RECT 341.160 548.700 343.460 549.000 ;
-        RECT 354.310 548.700 355.310 549.000 ;
-        RECT 366.160 548.700 368.840 549.000 ;
-        RECT 379.690 548.700 380.690 549.000 ;
-        RECT 391.540 548.700 393.840 549.000 ;
-        RECT 403.940 548.700 1106.740 549.000 ;
-        RECT 0.700 514.335 1106.740 548.700 ;
-        RECT 1.300 513.355 1106.740 514.335 ;
-        RECT 0.700 509.970 1106.740 513.355 ;
-        RECT 1.300 508.990 1106.740 509.970 ;
-        RECT 0.700 449.440 1106.740 508.990 ;
-        RECT 1.300 448.460 1106.740 449.440 ;
-        RECT 0.700 414.335 1106.740 448.460 ;
-        RECT 1.300 413.355 1106.740 414.335 ;
-        RECT 0.700 409.970 1106.740 413.355 ;
-        RECT 1.300 408.990 1106.740 409.970 ;
-        RECT 0.700 349.440 1106.740 408.990 ;
-        RECT 1.300 348.460 1106.740 349.440 ;
-        RECT 0.700 314.335 1106.740 348.460 ;
-        RECT 1.300 313.355 1106.740 314.335 ;
-        RECT 0.700 309.970 1106.740 313.355 ;
-        RECT 1.300 308.990 1106.740 309.970 ;
-        RECT 0.700 249.440 1106.740 308.990 ;
-        RECT 1.300 248.460 1106.740 249.440 ;
-        RECT 0.700 214.335 1106.740 248.460 ;
-        RECT 1.300 213.355 1106.740 214.335 ;
-        RECT 0.700 209.970 1106.740 213.355 ;
-        RECT 1.300 208.990 1106.740 209.970 ;
-        RECT 0.700 149.440 1106.740 208.990 ;
-        RECT 1.300 148.460 1106.740 149.440 ;
-        RECT 0.700 118.940 1106.740 148.460 ;
-        RECT 1.300 108.840 1106.740 118.940 ;
-        RECT 0.700 106.540 1106.740 108.840 ;
-        RECT 1.300 95.690 1106.740 106.540 ;
-        RECT 0.700 94.690 1106.740 95.690 ;
-        RECT 1.300 83.840 1106.740 94.690 ;
-        RECT 0.700 81.160 1106.740 83.840 ;
-        RECT 1.300 70.310 1106.740 81.160 ;
-        RECT 0.700 69.310 1106.740 70.310 ;
-        RECT 1.300 58.460 1106.740 69.310 ;
-        RECT 0.700 56.160 1106.740 58.460 ;
-        RECT 1.300 46.060 1106.740 56.160 ;
-        RECT 0.700 4.860 1106.740 46.060 ;
+        RECT 1.820 604.140 410.740 604.860 ;
+        RECT 411.900 604.140 476.820 604.860 ;
+        RECT 477.980 604.140 480.180 604.860 ;
+        RECT 481.340 604.140 495.860 604.860 ;
+        RECT 497.020 604.140 528.340 604.860 ;
+        RECT 530.620 604.140 552.980 604.860 ;
+        RECT 554.140 604.140 560.820 604.860 ;
+        RECT 561.980 604.140 565.300 604.860 ;
+        RECT 567.580 604.140 568.660 604.860 ;
+        RECT 569.820 604.140 1016.660 604.860 ;
+        RECT 1017.820 604.140 1096.660 604.860 ;
+        RECT 1.820 0.860 1096.660 604.140 ;
+        RECT 1.980 0.560 239.380 0.860 ;
+        RECT 240.540 0.560 588.820 0.860 ;
+        RECT 591.100 0.560 617.940 0.860 ;
+        RECT 619.100 0.560 621.300 0.860 ;
+        RECT 622.460 0.560 626.900 0.860 ;
+        RECT 628.060 0.560 636.980 0.860 ;
+        RECT 638.140 0.560 642.580 0.860 ;
+        RECT 644.860 0.560 742.260 0.860 ;
+        RECT 743.420 0.560 1050.260 0.860 ;
+        RECT 1051.420 0.560 1096.660 0.860 ;
       LAYER Metal3 ;
-        RECT 0.650 4.860 1106.740 543.940 ;
+        RECT 0.560 413.020 1096.660 602.980 ;
+        RECT 0.860 411.860 1096.660 413.020 ;
+        RECT 0.560 379.420 1096.660 411.860 ;
+        RECT 0.860 378.260 1096.660 379.420 ;
+        RECT 0.560 4.860 1096.660 378.260 ;
       LAYER Metal4 ;
-        RECT 3.320 4.860 1106.600 543.940 ;
-      LAYER Metal5 ;
-        RECT 3.180 27.610 1106.740 481.810 ;
+        RECT 3.320 27.700 25.300 556.720 ;
+        RECT 27.500 27.700 27.900 556.720 ;
+        RECT 30.100 27.700 100.300 556.720 ;
+        RECT 102.500 27.700 102.900 556.720 ;
+        RECT 105.100 27.700 175.300 556.720 ;
+        RECT 177.500 27.700 177.900 556.720 ;
+        RECT 180.100 27.700 250.300 556.720 ;
+        RECT 252.500 27.700 252.900 556.720 ;
+        RECT 255.100 27.700 325.300 556.720 ;
+        RECT 327.500 27.700 327.900 556.720 ;
+        RECT 330.100 27.700 400.300 556.720 ;
+        RECT 402.500 27.700 402.900 556.720 ;
+        RECT 405.100 27.700 475.300 556.720 ;
+        RECT 477.500 27.700 477.900 556.720 ;
+        RECT 480.100 27.700 550.300 556.720 ;
+        RECT 552.500 27.700 552.900 556.720 ;
+        RECT 555.100 27.700 625.300 556.720 ;
+        RECT 627.500 27.700 627.900 556.720 ;
+        RECT 630.100 27.700 700.300 556.720 ;
+        RECT 702.500 27.700 702.900 556.720 ;
+        RECT 705.100 27.700 775.300 556.720 ;
+        RECT 777.500 27.700 777.900 556.720 ;
+        RECT 780.100 27.700 850.300 556.720 ;
+        RECT 852.500 27.700 852.900 556.720 ;
+        RECT 855.100 27.700 925.300 556.720 ;
+        RECT 927.500 27.700 927.900 556.720 ;
+        RECT 930.100 27.700 1000.300 556.720 ;
+        RECT 1002.500 27.700 1002.900 556.720 ;
+        RECT 1005.100 27.700 1075.300 556.720 ;
+        RECT 1077.500 27.700 1077.900 556.720 ;
+        RECT 1080.100 27.700 1096.520 556.720 ;
   END
 END system_top_pad_wrapper
 END LIBRARY
