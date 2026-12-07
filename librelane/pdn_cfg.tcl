@@ -168,9 +168,8 @@ if { $::env(PDN_CORE_RING) == 1 } {
 # Padframe power bridge (A20_BH: connect West VSS and North VDD pins to core ring)
 # =============================================================================
 
-# Disabled: the A20_BH pad-ring DEF (FP_DEF_TEMPLATE) is no longer used, and the
-# builder needs it to locate the pad power pins. Set to 1 to re-enable.
-set ::_PG_ENABLE_BRIDGES 0
+# Re-enabled: A20_BH pad-ring DEF (FP_DEF_TEMPLATE) is active.
+set ::_PG_ENABLE_BRIDGES 1
 
 set ::_PG_BRIDGE_W_UM   2.0     ;# width (Y) of the VSS and VDD bridges
 set ::_PG_M2_LAND_UM    2.0     ;# VDD Metal2 landing reach from the die edge
@@ -347,7 +346,7 @@ proc _pg_build_power_bridges {} {
         foreach c $cols {
             lassign $c x1 x2 y1
             set cx [expr {int(($x1 + $x2) * 0.5 * $sc)}]
-            set ty [expr {int(550.0 * $dbu)}]
+            set ty [[$block getDieArea] yMax]
             
             set bx1 [expr {int($cx - $bw / 2)}]
             set by1 $vddB

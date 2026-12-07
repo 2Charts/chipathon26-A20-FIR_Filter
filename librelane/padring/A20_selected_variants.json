@@ -1,26 +1,93 @@
 {
   "project_size": {
-    "source_gds": "/Users/kanobailey/chipathon/2026/gds/A20/system_top.gds",
-    "top_cell": "system_top",
-    "layer": 0,
-    "datatype": 0,
+    "source_gds": "/home/mitch/integration-data/A20/final/gds/system_top_pad_wrapper.gds",
+    "top_cell": "system_top_pad_wrapper",
+    "block_type": "digital",
     "layout_dbu_microns": 0.001,
-    "rectangle_dbu": [
-      0,
-      0,
-      1110000,
-      550000
+    "physical_bbox_dbu": [
+      10770,
+      101490,
+      1083470,
+      560990
     ],
-    "width_microns": "1110",
-    "height_microns": "550",
+    "physical_bbox_microns": [
+      "10.77",
+      "101.49",
+      "1083.47",
+      "560.99"
+    ],
+    "prboundary_dbu": [
+      0,
+      0,
+      1100000,
+      605000
+    ],
+    "prboundary_microns": [
+      "0",
+      "0",
+      "1100",
+      "605"
+    ],
+    "width_microns": "1072.7",
+    "height_microns": "459.5",
     "top_cell_text": [
+      {
+        "text": "clk_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "clk_PU",
+        "layer": 36,
+        "datatype": 10
+      },
       {
         "text": "cs_n",
         "layer": 36,
         "datatype": 10
       },
       {
-        "text": "miso",
+        "text": "cs_n_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "cs_n_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_CS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_IE",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_IN",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_OUT",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "miso_SL",
         "layer": 36,
         "datatype": 10
       },
@@ -30,22 +97,62 @@
         "datatype": 10
       },
       {
+        "text": "mosi",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "mosi_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "mosi_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "rst_n",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "rst_n_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "rst_n_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
         "text": "sck",
         "layer": 36,
         "datatype": 10
       },
       {
+        "text": "sck_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "sck_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "uart_rx_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "uart_rx_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
         "text": "clk",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "mosi",
-        "layer": 42,
-        "datatype": 10
-      },
-      {
-        "text": "rst_n",
         "layer": 42,
         "datatype": 10
       },

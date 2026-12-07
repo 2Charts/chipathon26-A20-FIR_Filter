@@ -31,7 +31,7 @@
 <polyline points="379 4.64102e-08 380 1" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="455 0 455 350 380 350 380 3.48077e-06 455 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="440 6.96153e-07 455 15" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="417.5" y="175" class="small">gf180mcu_fd_io__bi_24t</text>
+<text text-anchor="middle" x="417.5" y="175" class="small">gf180mcu_fd_io__in_c</text>
 <text text-anchor="middle" x="417.5" y="195" class="small">N01</text>
 <polyline points="460 0 460 350 455 350 455 2.32051e-07 460 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="459 4.64102e-08 460 1" style="stroke:#F25844;stroke-width:0.75" />
@@ -59,7 +59,7 @@
 <polyline points="579 4.64102e-08 580 1" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="655 0 655 350 580 350 580 3.48077e-06 655 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="640 6.96153e-07 655 15" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="617.5" y="175" class="small">gf180mcu_fd_io__in_c</text>
+<text text-anchor="middle" x="617.5" y="175" class="small">gf180mcu_fd_io__dvdd</text>
 <text text-anchor="middle" x="617.5" y="195" class="small">N03</text>
 <polyline points="660 0 660 350 655 350 655 2.32051e-07 660 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="659 4.64102e-08 660 1" style="stroke:#F25844;stroke-width:0.75" />
@@ -73,7 +73,7 @@
 <polyline points="679 4.64102e-08 680 1" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="755 0 755 350 680 350 680 3.48077e-06 755 0" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="740 6.96153e-07 755 15" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="717.5" y="175" class="small">gf180mcu_fd_io__dvdd</text>
+<text text-anchor="middle" x="717.5" y="175" class="small">gf180mcu_fd_io__asig_5p0</text>
 <text text-anchor="middle" x="717.5" y="195" class="small">N04</text>
 <polyline points="760 0 760 350 755 350 755 2.32051e-07 760 0" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="759 4.64102e-08 760 1" style="stroke:#F25844;stroke-width:0.75" />
@@ -891,7 +891,7 @@
 <polyline points="6.96153e-08 956 1 955" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 880 350 880 350 955 5.22115e-06 955 0 880" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 895 15 880" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="917.5" class="small">gf180mcu_fd_io__asig_5p0</text>
+<text text-anchor="middle" x="175" y="917.5" class="small">gf180mcu_fd_io__dvss</text>
 <text text-anchor="middle" x="175" y="937.5" class="small">W17</text>
 <polyline points="0 875 350 875 350 880 3.48077e-07 880 0 875" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 876 1 875" style="stroke:#F25844;stroke-width:0.75" />
@@ -905,7 +905,7 @@
 <polyline points="6.96153e-08 856 1 855" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 780 350 780 350 855 5.22115e-06 855 0 780" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 795 15 780" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="817.5" class="small">gf180mcu_fd_io__dvss</text>
+<text text-anchor="middle" x="175" y="817.5" class="small">gf180mcu_fd_io__in_c</text>
 <text text-anchor="middle" x="175" y="837.5" class="small">W18</text>
 <polyline points="0 775 350 775 350 780 3.48077e-07 780 0 775" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 776 1 775" style="stroke:#F25844;stroke-width:0.75" />
@@ -961,7 +961,7 @@
 <polyline points="6.96153e-08 456 1 455" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 380 350 380 350 455 5.22115e-06 455 0 380" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 395 15 380" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="417.5" class="small">gf180mcu_fd_io__in_c</text>
+<text text-anchor="middle" x="175" y="417.5" class="small">gf180mcu_fd_io__bi_24t</text>
 <text text-anchor="middle" x="175" y="437.5" class="small">W22</text>
 <polyline points="0 375 350 375 350 380 3.48077e-07 380 0 375" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 376 1 375" style="stroke:#F25844;stroke-width:0.75" />

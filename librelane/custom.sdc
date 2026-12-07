@@ -61,6 +61,10 @@ set core_inputs [get_ports {
 set_input_delay -min 0 -clock $clocks $core_inputs
 set_input_delay -max $input_delay_value -clock $clocks $core_inputs
 
+# Unused bidirectional pad input (miso is output-only)
+set_input_delay 0 -clock $clocks [get_ports miso_IN]
+set_false_path -from [get_ports miso_IN]
+
 # Output load
 set cap_load [expr $::env(OUTPUT_CAP_LOAD) / 1000.0]
 puts "\[INFO] Setting load to: $cap_load"

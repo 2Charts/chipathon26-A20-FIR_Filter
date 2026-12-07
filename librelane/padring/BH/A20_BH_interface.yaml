@@ -4,25 +4,21 @@ source_padring_def: build/padframes/A20/project_defs/BH/A20_BH_padring.def
 variant: BH
 origin_microns:
 - '350'
-- '2035'
+- '1980'
 origin_dbu:
 - 70000
-- 407000
+- 396000
 size_microns:
 - '1110'
-- '550'
+- '605'
 diearea_dbu:
 - 0
 - 0
 - 222000
-- 110000
-usable_area: 610500
+- 121000
+usable_area: 671550
 blockages: []
-metal2_blockages:
-- - 0
-  - 0
-  - 400
-  - 4200
+metal2_blockages: []
 routing_blockage_layers:
 - Metal1
 - Metal2
@@ -34,8 +30,8 @@ pins:
   default_project_pin: VSS
   project_pin: VSS
   cell_terminal: DVSS
-  padring_instance: W18
-  physical_pad_slot: W18
+  padring_instance: W17
+  physical_pad_slot: W17
   cell: gf180mcu_fd_io__dvss
   direction: INOUT
   use: GROUND
@@ -43,105 +39,105 @@ pins:
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 428828
+    - 408828
     - 70000
-    - 430728
+    - 410728
     extended_top_level:
     - 70000
-    - 428828
+    - 408828
     - 70200
-    - 430728
+    - 410728
     translated_user:
     - 0
-    - 21828
+    - 12828
     - 200
-    - 23728
+    - 14728
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 426198
+    - 406198
     - 70000
-    - 428248
+    - 408248
     extended_top_level:
     - 70000
-    - 426198
+    - 406198
     - 70200
-    - 428248
+    - 408248
     translated_user:
     - 0
-    - 19198
+    - 10198
     - 200
-    - 21248
+    - 12248
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 423828
+    - 403828
     - 70000
-    - 425878
+    - 405878
     extended_top_level:
     - 70000
-    - 423828
+    - 403828
     - 70200
-    - 425878
+    - 405878
     translated_user:
     - 0
-    - 16828
+    - 7828
     - 200
-    - 18878
+    - 9878
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 421122
+    - 401122
     - 70000
-    - 423172
+    - 403172
     extended_top_level:
     - 70000
-    - 421122
+    - 401122
     - 70200
-    - 423172
+    - 403172
     translated_user:
     - 0
-    - 14122
+    - 5122
     - 200
-    - 16172
+    - 7172
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 418752
+    - 398752
     - 70000
-    - 420802
+    - 400802
     extended_top_level:
     - 70000
-    - 418752
+    - 398752
     - 70200
-    - 420802
+    - 400802
     translated_user:
     - 0
-    - 11752
+    - 2752
     - 200
-    - 13802
+    - 4802
   - routing_layer: Metal2
     top_level:
     - 69800
-    - 416272
+    - 396272
     - 70000
-    - 418172
+    - 398172
     extended_top_level:
     - 70000
-    - 416272
+    - 396272
     - 70200
-    - 418172
+    - 398172
     translated_user:
     - 0
-    - 9272
+    - 272
     - 200
-    - 11172
+    - 2172
 - user_pin_name: clk
   default_project_pin: clk_PU
   project_pin: clk_PU
   cell_terminal: PU
-  padring_instance: W19
-  physical_pad_slot: W19
+  padring_instance: W18
+  physical_pad_slot: W18
   cell: gf180mcu_fd_io__in_c
   direction: OUTPUT
   use: SIGNAL
@@ -149,25 +145,25 @@ pins:
   - routing_layer: Metal2
     top_level:
     - 66054
-    - 449731
+    - 429731
     - 70000
-    - 449807
+    - 429807
     extended_top_level:
     - 70000
-    - 449731
+    - 429731
     - 70200
-    - 449807
+    - 429807
     translated_user:
     - 0
-    - 42731
+    - 33731
     - 200
-    - 42807
+    - 33807
 - user_pin_name: clk
   default_project_pin: clk_PD
   project_pin: clk_PD
   cell_terminal: PD
-  padring_instance: W19
-  physical_pad_slot: W19
+  padring_instance: W18
+  physical_pad_slot: W18
   cell: gf180mcu_fd_io__in_c
   direction: OUTPUT
   use: SIGNAL
@@ -175,23 +171,101 @@ pins:
   - routing_layer: Metal2
     top_level:
     - 65990
-    - 448858
+    - 428858
     - 70000
-    - 448934
+    - 428934
     extended_top_level:
     - 70000
-    - 448858
+    - 428858
     - 70200
-    - 448934
+    - 428934
     translated_user:
     - 0
-    - 41858
+    - 32858
     - 200
-    - 41934
+    - 32934
 - user_pin_name: clk
   default_project_pin: clk
   project_pin: clk
   cell_terminal: Y
+  padring_instance: W18
+  physical_pad_slot: W18
+  cell: gf180mcu_fd_io__in_c
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 63950
+    - 416752
+    - 70000
+    - 416828
+    extended_top_level:
+    - 70000
+    - 416752
+    - 70200
+    - 416828
+    translated_user:
+    - 0
+    - 20752
+    - 200
+    - 20828
+- user_pin_name: rst_n
+  default_project_pin: rst_n_PU
+  project_pin: rst_n_PU
+  cell_terminal: PU
+  padring_instance: W19
+  physical_pad_slot: W19
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66054
+    - 449731
+    - 70000
+    - 449807
+    extended_top_level:
+    - 70000
+    - 449731
+    - 70200
+    - 449807
+    translated_user:
+    - 0
+    - 53731
+    - 200
+    - 53807
+- user_pin_name: rst_n
+  default_project_pin: rst_n_PD
+  project_pin: rst_n_PD
+  cell_terminal: PD
+  padring_instance: W19
+  physical_pad_slot: W19
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 65990
+    - 448858
+    - 70000
+    - 448934
+    extended_top_level:
+    - 70000
+    - 448858
+    - 70200
+    - 448934
+    translated_user:
+    - 0
+    - 52858
+    - 200
+    - 52934
+- user_pin_name: rst_n
+  default_project_pin: rst_n
+  project_pin: rst_n
+  cell_terminal: Y
   padring_instance: W19
   physical_pad_slot: W19
   cell: gf180mcu_fd_io__in_c
@@ -211,93 +285,15 @@ pins:
     - 436828
     translated_user:
     - 0
-    - 29752
+    - 40752
     - 200
-    - 29828
-- user_pin_name: rst_n
-  default_project_pin: rst_n_PU
-  project_pin: rst_n_PU
-  cell_terminal: PU
-  padring_instance: W20
-  physical_pad_slot: W20
-  cell: gf180mcu_fd_io__in_c
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 66054
-    - 469731
-    - 70000
-    - 469807
-    extended_top_level:
-    - 70000
-    - 469731
-    - 70200
-    - 469807
-    translated_user:
-    - 0
-    - 62731
-    - 200
-    - 62807
-- user_pin_name: rst_n
-  default_project_pin: rst_n_PD
-  project_pin: rst_n_PD
-  cell_terminal: PD
-  padring_instance: W20
-  physical_pad_slot: W20
-  cell: gf180mcu_fd_io__in_c
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 65990
-    - 468858
-    - 70000
-    - 468934
-    extended_top_level:
-    - 70000
-    - 468858
-    - 70200
-    - 468934
-    translated_user:
-    - 0
-    - 61858
-    - 200
-    - 61934
-- user_pin_name: rst_n
-  default_project_pin: rst_n
-  project_pin: rst_n
-  cell_terminal: Y
-  padring_instance: W20
-  physical_pad_slot: W20
-  cell: gf180mcu_fd_io__in_c
-  direction: INPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 63950
-    - 456752
-    - 70000
-    - 456828
-    extended_top_level:
-    - 70000
-    - 456752
-    - 70200
-    - 456828
-    translated_user:
-    - 0
-    - 49752
-    - 200
-    - 49828
+    - 40828
 - user_pin_name: uart_rx
   default_project_pin: uart_rx_PU
   project_pin: uart_rx_PU
   cell_terminal: PU
-  padring_instance: W21
-  physical_pad_slot: W21
+  padring_instance: W20
+  physical_pad_slot: W20
   cell: gf180mcu_fd_io__in_c
   direction: OUTPUT
   use: SIGNAL
@@ -305,23 +301,101 @@ pins:
   - routing_layer: Metal2
     top_level:
     - 66054
-    - 489731
+    - 469731
     - 70000
-    - 489807
+    - 469807
     extended_top_level:
     - 70000
-    - 489731
+    - 469731
     - 70200
-    - 489807
+    - 469807
     translated_user:
     - 0
-    - 82731
+    - 73731
     - 200
-    - 82807
+    - 73807
 - user_pin_name: uart_rx
   default_project_pin: uart_rx_PD
   project_pin: uart_rx_PD
   cell_terminal: PD
+  padring_instance: W20
+  physical_pad_slot: W20
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 65990
+    - 468858
+    - 70000
+    - 468934
+    extended_top_level:
+    - 70000
+    - 468858
+    - 70200
+    - 468934
+    translated_user:
+    - 0
+    - 72858
+    - 200
+    - 72934
+- user_pin_name: uart_rx
+  default_project_pin: uart_rx
+  project_pin: uart_rx
+  cell_terminal: Y
+  padring_instance: W20
+  physical_pad_slot: W20
+  cell: gf180mcu_fd_io__in_c
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 63950
+    - 456752
+    - 70000
+    - 456828
+    extended_top_level:
+    - 70000
+    - 456752
+    - 70200
+    - 456828
+    translated_user:
+    - 0
+    - 60752
+    - 200
+    - 60828
+- user_pin_name: mosi
+  default_project_pin: mosi_PU
+  project_pin: mosi_PU
+  cell_terminal: PU
+  padring_instance: W21
+  physical_pad_slot: W21
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66054
+    - 489731
+    - 70000
+    - 489807
+    extended_top_level:
+    - 70000
+    - 489731
+    - 70200
+    - 489807
+    translated_user:
+    - 0
+    - 93731
+    - 200
+    - 93807
+- user_pin_name: mosi
+  default_project_pin: mosi_PD
+  project_pin: mosi_PD
+  cell_terminal: PD
   padring_instance: W21
   physical_pad_slot: W21
   cell: gf180mcu_fd_io__in_c
@@ -341,12 +415,12 @@ pins:
     - 488934
     translated_user:
     - 0
-    - 81858
+    - 92858
     - 200
-    - 81934
-- user_pin_name: uart_rx
-  default_project_pin: uart_rx
-  project_pin: uart_rx
+    - 92934
+- user_pin_name: mosi
+  default_project_pin: mosi
+  project_pin: mosi
   cell_terminal: Y
   padring_instance: W21
   physical_pad_slot: W21
@@ -367,16 +441,120 @@ pins:
     - 476828
     translated_user:
     - 0
-    - 69752
+    - 80752
     - 200
-    - 69828
-- user_pin_name: mosi
-  default_project_pin: mosi_PU
-  project_pin: mosi_PU
+    - 80828
+- user_pin_name: miso
+  default_project_pin: miso_CS
+  project_pin: miso_CS
+  cell_terminal: CS
+  padring_instance: W22
+  physical_pad_slot: W22
+  cell: gf180mcu_fd_io__bi_24t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 65679
+    - 510252
+    - 70000
+    - 510328
+    extended_top_level:
+    - 70000
+    - 510252
+    - 70200
+    - 510328
+    translated_user:
+    - 0
+    - 114252
+    - 200
+    - 114328
+- user_pin_name: miso
+  default_project_pin: miso_SL
+  project_pin: miso_SL
+  cell_terminal: SL
+  padring_instance: W22
+  physical_pad_slot: W22
+  cell: gf180mcu_fd_io__bi_24t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 52998
+    - 497190
+    - 70000
+    - 497266
+    extended_top_level:
+    - 70000
+    - 497190
+    - 70200
+    - 497266
+    translated_user:
+    - 0
+    - 101190
+    - 200
+    - 101266
+- user_pin_name: miso
+  default_project_pin: miso_IE
+  project_pin: miso_IE
+  cell_terminal: IE
+  padring_instance: W22
+  physical_pad_slot: W22
+  cell: gf180mcu_fd_io__bi_24t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66954
+    - 508647
+    - 70000
+    - 508723
+    extended_top_level:
+    - 70000
+    - 508647
+    - 70200
+    - 508723
+    translated_user:
+    - 0
+    - 112647
+    - 200
+    - 112723
+- user_pin_name: miso
+  default_project_pin: miso_OE
+  project_pin: miso_oe
+  cell_terminal: OE
+  padring_instance: W22
+  physical_pad_slot: W22
+  cell: gf180mcu_fd_io__bi_24t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 53238
+    - 496898
+    - 70000
+    - 496974
+    extended_top_level:
+    - 70000
+    - 496898
+    - 70200
+    - 496974
+    translated_user:
+    - 0
+    - 100898
+    - 200
+    - 100974
+- user_pin_name: miso
+  default_project_pin: miso_PU
+  project_pin: miso_PU
   cell_terminal: PU
   padring_instance: W22
   physical_pad_slot: W22
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_24t
   direction: OUTPUT
   use: SIGNAL
   rectangles:
@@ -393,16 +571,16 @@ pins:
     - 509807
     translated_user:
     - 0
-    - 102731
+    - 113731
     - 200
-    - 102807
-- user_pin_name: mosi
-  default_project_pin: mosi_PD
-  project_pin: mosi_PD
+    - 113807
+- user_pin_name: miso
+  default_project_pin: miso_PD
+  project_pin: miso_PD
   cell_terminal: PD
   padring_instance: W22
   physical_pad_slot: W22
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_24t
   direction: OUTPUT
   use: SIGNAL
   rectangles:
@@ -419,16 +597,42 @@ pins:
     - 508934
     translated_user:
     - 0
-    - 101858
+    - 112858
     - 200
-    - 101934
-- user_pin_name: mosi
-  default_project_pin: mosi
-  project_pin: mosi
+    - 112934
+- user_pin_name: miso
+  default_project_pin: miso_OUT
+  project_pin: miso_OUT
+  cell_terminal: A
+  padring_instance: W22
+  physical_pad_slot: W22
+  cell: gf180mcu_fd_io__bi_24t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 52862
+    - 497044
+    - 70000
+    - 497120
+    extended_top_level:
+    - 70000
+    - 497044
+    - 70200
+    - 497120
+    translated_user:
+    - 0
+    - 101044
+    - 200
+    - 101120
+- user_pin_name: miso
+  default_project_pin: miso_IN
+  project_pin: miso_IN
   cell_terminal: Y
   padring_instance: W22
   physical_pad_slot: W22
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_24t
   direction: INPUT
   use: SIGNAL
   rectangles:
@@ -445,120 +649,16 @@ pins:
     - 496828
     translated_user:
     - 0
-    - 89752
+    - 100752
     - 200
-    - 89828
-- user_pin_name: miso
-  default_project_pin: miso_CS
-  project_pin: miso_CS
-  cell_terminal: CS
-  padring_instance: N01
-  physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 90252
-    - 517000
-    - 90328
-    - 521321
-    extended_top_level:
-    - 90252
-    - 516800
-    - 90328
-    - 517000
-    translated_user:
-    - 20252
-    - 109800
-    - 20328
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_SL
-  project_pin: miso_SL
-  cell_terminal: SL
-  padring_instance: N01
-  physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 77190
-    - 517000
-    - 77266
-    - 534002
-    extended_top_level:
-    - 77190
-    - 516800
-    - 77266
-    - 517000
-    translated_user:
-    - 7190
-    - 109800
-    - 7266
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_IE
-  project_pin: miso_IE
-  cell_terminal: IE
-  padring_instance: N01
-  physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 88647
-    - 517000
-    - 88723
-    - 520046
-    extended_top_level:
-    - 88647
-    - 516800
-    - 88723
-    - 517000
-    translated_user:
-    - 18647
-    - 109800
-    - 18723
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_OE
-  project_pin: miso_oe
-  cell_terminal: OE
-  padring_instance: N01
-  physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 76898
-    - 517000
-    - 76974
-    - 533762
-    extended_top_level:
-    - 76898
-    - 516800
-    - 76974
-    - 517000
-    translated_user:
-    - 6898
-    - 109800
-    - 6974
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_PU
-  project_pin: miso_PU
+    - 100828
+- user_pin_name: sck
+  default_project_pin: sck_PU
+  project_pin: sck_PU
   cell_terminal: PU
   padring_instance: N01
   physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
+  cell: gf180mcu_fd_io__in_c
   direction: OUTPUT
   use: SIGNAL
   rectangles:
@@ -575,16 +675,16 @@ pins:
     - 517000
     translated_user:
     - 19731
-    - 109800
+    - 120800
     - 19807
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_PD
-  project_pin: miso_PD
+    - 121000
+- user_pin_name: sck
+  default_project_pin: sck_PD
+  project_pin: sck_PD
   cell_terminal: PD
   padring_instance: N01
   physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
+  cell: gf180mcu_fd_io__in_c
   direction: OUTPUT
   use: SIGNAL
   rectangles:
@@ -601,42 +701,16 @@ pins:
     - 517000
     translated_user:
     - 18858
-    - 109800
+    - 120800
     - 18934
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_OUT
-  project_pin: miso_OUT
-  cell_terminal: A
-  padring_instance: N01
-  physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 77044
-    - 517000
-    - 77120
-    - 534138
-    extended_top_level:
-    - 77044
-    - 516800
-    - 77120
-    - 517000
-    translated_user:
-    - 7044
-    - 109800
-    - 7120
-    - 110000
-- user_pin_name: miso
-  default_project_pin: miso_IN
-  project_pin: miso_IN
+    - 121000
+- user_pin_name: sck
+  default_project_pin: sck
+  project_pin: sck
   cell_terminal: Y
   padring_instance: N01
   physical_pad_slot: N01
-  cell: gf180mcu_fd_io__bi_24t
+  cell: gf180mcu_fd_io__in_c
   direction: INPUT
   use: SIGNAL
   rectangles:
@@ -653,12 +727,12 @@ pins:
     - 517000
     translated_user:
     - 6752
-    - 109800
+    - 120800
     - 6828
-    - 110000
-- user_pin_name: sck
-  default_project_pin: sck_PU
-  project_pin: sck_PU
+    - 121000
+- user_pin_name: cs_n
+  default_project_pin: cs_n_PU
+  project_pin: cs_n_PU
   cell_terminal: PU
   padring_instance: N02
   physical_pad_slot: N02
@@ -679,12 +753,12 @@ pins:
     - 517000
     translated_user:
     - 39731
-    - 109800
+    - 120800
     - 39807
-    - 110000
-- user_pin_name: sck
-  default_project_pin: sck_PD
-  project_pin: sck_PD
+    - 121000
+- user_pin_name: cs_n
+  default_project_pin: cs_n_PD
+  project_pin: cs_n_PD
   cell_terminal: PD
   padring_instance: N02
   physical_pad_slot: N02
@@ -705,12 +779,12 @@ pins:
     - 517000
     translated_user:
     - 38858
-    - 109800
+    - 120800
     - 38934
-    - 110000
-- user_pin_name: sck
-  default_project_pin: sck
-  project_pin: sck
+    - 121000
+- user_pin_name: cs_n
+  default_project_pin: cs_n
+  project_pin: cs_n
   cell_terminal: Y
   padring_instance: N02
   physical_pad_slot: N02
@@ -731,226 +805,216 @@ pins:
     - 517000
     translated_user:
     - 26752
-    - 109800
+    - 120800
     - 26828
-    - 110000
-- user_pin_name: cs_n
-  default_project_pin: cs_n_PU
-  project_pin: cs_n_PU
-  cell_terminal: PU
-  padring_instance: N03
-  physical_pad_slot: N03
-  cell: gf180mcu_fd_io__in_c
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 129731
-    - 517000
-    - 129807
-    - 520946
-    extended_top_level:
-    - 129731
-    - 516800
-    - 129807
-    - 517000
-    translated_user:
-    - 59731
-    - 109800
-    - 59807
-    - 110000
-- user_pin_name: cs_n
-  default_project_pin: cs_n_PD
-  project_pin: cs_n_PD
-  cell_terminal: PD
-  padring_instance: N03
-  physical_pad_slot: N03
-  cell: gf180mcu_fd_io__in_c
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 128858
-    - 517000
-    - 128934
-    - 521010
-    extended_top_level:
-    - 128858
-    - 516800
-    - 128934
-    - 517000
-    translated_user:
-    - 58858
-    - 109800
-    - 58934
-    - 110000
-- user_pin_name: cs_n
-  default_project_pin: cs_n
-  project_pin: cs_n
-  cell_terminal: Y
-  padring_instance: N03
-  physical_pad_slot: N03
-  cell: gf180mcu_fd_io__in_c
-  direction: INPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 116752
-    - 517000
-    - 116828
-    - 523050
-    extended_top_level:
-    - 116752
-    - 516800
-    - 116828
-    - 517000
-    translated_user:
-    - 46752
-    - 109800
-    - 46828
-    - 110000
+    - 121000
 - user_pin_name: VDD
   default_project_pin: VDD
   project_pin: VDD
   cell_terminal: DVDD
-  padring_instance: N04
-  physical_pad_slot: N04
+  padring_instance: N03
+  physical_pad_slot: N03
   cell: gf180mcu_fd_io__dvdd
   direction: INOUT
   use: POWER
   rectangles:
   - routing_layer: Metal2
     top_level:
-    - 148828
+    - 128828
     - 517000
-    - 150728
+    - 130728
     - 517931
     extended_top_level:
-    - 148828
+    - 128828
     - 516800
-    - 150728
+    - 130728
     - 517000
     translated_user:
-    - 78828
-    - 109800
-    - 80728
-    - 110000
+    - 58828
+    - 120800
+    - 60728
+    - 121000
   - routing_layer: Metal2
     top_level:
-    - 146198
+    - 126198
     - 517000
-    - 148248
+    - 128248
     - 517931
     extended_top_level:
-    - 146198
+    - 126198
     - 516800
-    - 148248
+    - 128248
     - 517000
     translated_user:
-    - 76198
-    - 109800
-    - 78248
-    - 110000
+    - 56198
+    - 120800
+    - 58248
+    - 121000
   - routing_layer: Metal2
     top_level:
-    - 143828
+    - 123828
     - 517000
-    - 145878
+    - 125878
     - 517931
     extended_top_level:
-    - 143828
+    - 123828
     - 516800
-    - 145878
+    - 125878
     - 517000
     translated_user:
-    - 73828
-    - 109800
-    - 75878
-    - 110000
+    - 53828
+    - 120800
+    - 55878
+    - 121000
   - routing_layer: Metal2
     top_level:
-    - 141122
+    - 121122
     - 517000
-    - 143172
+    - 123172
     - 517931
     extended_top_level:
-    - 141122
+    - 121122
     - 516800
-    - 143172
+    - 123172
     - 517000
     translated_user:
-    - 71122
-    - 109800
-    - 73172
-    - 110000
+    - 51122
+    - 120800
+    - 53172
+    - 121000
   - routing_layer: Metal2
     top_level:
-    - 138752
+    - 118752
     - 517000
-    - 140802
+    - 120802
     - 517931
     extended_top_level:
-    - 138752
+    - 118752
     - 516800
-    - 140802
+    - 120802
     - 517000
     translated_user:
-    - 68752
-    - 109800
-    - 70802
-    - 110000
+    - 48752
+    - 120800
+    - 50802
+    - 121000
   - routing_layer: Metal2
     top_level:
-    - 136272
+    - 116272
     - 517000
-    - 138172
+    - 118172
     - 517931
     extended_top_level:
-    - 136272
+    - 116272
     - 516800
-    - 138172
+    - 118172
     - 517000
     translated_user:
-    - 66272
-    - 109800
-    - 68172
-    - 110000
+    - 46272
+    - 120800
+    - 48172
+    - 121000
 project_gds_size:
-  source_gds: /Users/kanobailey/chipathon/2026/gds/A20/system_top.gds
-  top_cell: system_top
-  layer: 0
-  datatype: 0
+  source_gds: /home/mitch/integration-data/A20/final/gds/system_top_pad_wrapper.gds
+  top_cell: system_top_pad_wrapper
+  block_type: digital
   layout_dbu_microns: 0.001
-  rectangle_dbu:
+  physical_bbox_dbu:
+  - 10770
+  - 101490
+  - 1083470
+  - 560990
+  physical_bbox_microns:
+  - '10.77'
+  - '101.49'
+  - '1083.47'
+  - '560.99'
+  prboundary_dbu:
   - 0
   - 0
-  - 1110000
-  - 550000
-  width_microns: '1110'
-  height_microns: '550'
+  - 1100000
+  - 605000
+  prboundary_microns:
+  - '0'
+  - '0'
+  - '1100'
+  - '605'
+  width_microns: '1072.7'
+  height_microns: '459.5'
   top_cell_text:
+  - text: clk_PD
+    layer: 36
+    datatype: 10
+  - text: clk_PU
+    layer: 36
+    datatype: 10
   - text: cs_n
     layer: 36
     datatype: 10
-  - text: miso
+  - text: cs_n_PD
+    layer: 36
+    datatype: 10
+  - text: cs_n_PU
+    layer: 36
+    datatype: 10
+  - text: miso_CS
+    layer: 36
+    datatype: 10
+  - text: miso_IE
+    layer: 36
+    datatype: 10
+  - text: miso_IN
+    layer: 36
+    datatype: 10
+  - text: miso_OUT
+    layer: 36
+    datatype: 10
+  - text: miso_PD
+    layer: 36
+    datatype: 10
+  - text: miso_PU
+    layer: 36
+    datatype: 10
+  - text: miso_SL
     layer: 36
     datatype: 10
   - text: miso_oe
     layer: 36
     datatype: 10
+  - text: mosi
+    layer: 36
+    datatype: 10
+  - text: mosi_PD
+    layer: 36
+    datatype: 10
+  - text: mosi_PU
+    layer: 36
+    datatype: 10
+  - text: rst_n
+    layer: 36
+    datatype: 10
+  - text: rst_n_PD
+    layer: 36
+    datatype: 10
+  - text: rst_n_PU
+    layer: 36
+    datatype: 10
   - text: sck
     layer: 36
     datatype: 10
+  - text: sck_PD
+    layer: 36
+    datatype: 10
+  - text: sck_PU
+    layer: 36
+    datatype: 10
+  - text: uart_rx_PD
+    layer: 36
+    datatype: 10
+  - text: uart_rx_PU
+    layer: 36
+    datatype: 10
   - text: clk
-    layer: 42
-    datatype: 10
-  - text: mosi
-    layer: 42
-    datatype: 10
-  - text: rst_n
     layer: 42
     datatype: 10
   - text: uart_rx
