@@ -23,10 +23,15 @@ SLANG_ARGUMENTS: ['--keep-hierarchy']
 CLOCK_PORT: clk
 CLOCK_NET: clk
 CLOCK_PERIOD: 62.5
-# Die area: 1100x605 um absolute
+# Die area: 1110x605 um absolute
+FP_DEF_TEMPLATE: dir::padring/BH/A20_BH.def
+FP_TEMPLATE_MATCH_MODE: permissive
+FP_TEMPLATE_COPY_POWER_PINS: true
+PDN_ENABLE_PINS: false
+
 FP_SIZING: absolute
-DIE_AREA: [0, 0, 1100, 605]
-CORE_AREA: [10, 10, 1090, 595]
+DIE_AREA: [0, 0, 1110, 605]
+CORE_AREA: [10, 10, 1100, 595]
 ERROR_ON_PDN_VIOLATIONS: false
 # Power / ground nets.
 VDD_NETS:
